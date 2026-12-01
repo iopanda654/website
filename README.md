@@ -1,48 +1,40 @@
 # BenHolt.io — Professional Portfolio
 
-This version deliberately keeps the site small and low-maintenance.
+This version positions the site as a low-maintenance credibility layer behind Ben's CV and LinkedIn rather than a blog or content business.
 
 ## Files
-- `index.html` — main one-page portfolio
-- `style.css` — all styling
+- `index.html` — one-page professional portfolio
+- `style.css` — site styling including before/after case-study components
 - `script.js` — mobile menu + current year
 - `about.html` — redirect to the About section
 - `tools.html` — redirect to Selected Work
+- `PROJECT-ASSET-CHECKLIST.md` — visuals, evidence and details still needed for each case study
 
-## Before publishing
-1. Replace both instances of `YOUR_LINKEDIN_URL` in `index.html`.
-2. Review the wording in each project card.
-3. Do **not** publish confidential employer screenshots, internal financial data, employee information, internal IDs, proprietary formulas/code, or system screens that should not be public.
-4. If you want real project screenshots, recreate them with dummy/anonymised data first.
-5. Optional: add a PDF CV and uncomment the CV button near the bottom of `index.html`.
+## Current case studies
+1. Revenue journal redesign — BEFORE / AFTER placeholders
+2. Balance sheet reconciliation redesign — BEFORE / AFTER placeholders
+3. Central finance team hub — Teams/knowledge-management placeholder
+4. Central finance invoice workflow — workflow visual
+5. Forecasting model development — chart placeholder
+6. Complex finance investigations — Revenue Earned Not Paid + payroll accrual/variance placeholders
 
-## Suggested screenshot approach
-Use recreated examples rather than screenshots copied directly from work systems.
-
-Good examples:
-- a recreated actual-vs-forecast chart using dummy data
-- an anonymised workflow diagram
-- a recreated month-end dashboard
-- a generic before/after process map
-
-The site should prove how you think and what you can build without revealing employer IP.
+## Confidentiality / IP rule
+All screenshots and data shown publicly should be recreated, anonymised or dummy data. Do not publish confidential employer information, real financial data, employee information, internal email addresses, account/property identifiers, proprietary formulas/code, or sensitive system screenshots.
 
 ## Deployment
-Your previous setup used a GitHub repository connected to Cloudflare Pages.
+The intended setup is a GitHub repository connected to Cloudflare Pages, with the domain managed separately. Updating these Drive files does not itself update the live website.
 
-Typical workflow:
-1. Replace the files in the GitHub repo with these files.
-2. Commit/push.
-3. Cloudflare Pages should redeploy automatically.
-4. Check `https://benholt.io` on desktop and mobile.
+When ready to publish:
+1. Copy/commit the approved files to the GitHub repository used by BenHolt.io.
+2. Allow Cloudflare Pages to redeploy.
+3. Check the live site on desktop and mobile.
 
 ## Positioning
-The intent is not to become a content creator or blogger.
+The site should demonstrate a progression from:
+- improving a finance tool
+- improving a finance process
+- improving how a finance team operates
+- investigating and solving complex finance problems
+- applying advanced analytics where useful
 
-The site acts as a credibility layer behind:
-- LinkedIn
-- your CV
-- recruiter conversations
-- job interviews
-
-Update it only when you have something genuinely worth showing.
+The aim is evidence of capability, not high-volume self-promotion.
